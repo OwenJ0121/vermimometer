@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Vermimometer",
+    "slug": "Vermimometer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/VermIcon.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/VermIcon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.owenj.Vermimometer"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/VermIcon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "80414f21-d429-47a0-9322-b97eba9a00ca"
+      }
+    }
+  }
+}
